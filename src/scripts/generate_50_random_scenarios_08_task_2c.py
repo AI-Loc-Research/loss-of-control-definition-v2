@@ -1,6 +1,6 @@
 """Script for Step B: draw the human-verification sample (50 of the 193 scenarios, excluding the earlier 25).
 
-run: uv run python -m src.scripts.pick_50_random_scenarios_proportionally
+    run: uv run python -m src.scripts.generate_50_random_scenarios_08_task_2c
 
 - Seed: SEED = 42, the seed of the earlier 25-scenario round, reused for consistency .
 
@@ -35,8 +35,9 @@ import pandas as pd
 # --- Set these (paths relative to the repo root) ---
 INPUT_PATH = "output/07_task_2c_llm_judgements_merged.xlsx"
 SHEET_NAME = "judgements"
-EXCLUDE_PATH = "materials/25_random_picked_scenario_to_label_FILTERED.xlsx"   # earlier 25
-OUTPUT_PATH = "output/50_random_scenarios_proportionally.xlsx"
+# earlier 25; which already been labels; so exclude it
+EXCLUDE_PATH = "materials/25_random_picked_scenario_to_label_TEMPLATE.xlsx"   
+OUTPUT_PATH = "output/08_task_2c_50_random_scenarios_TEMPLATE.xlsx"
 
 SEED = 42            # same as the earlier 25; for consistency and reproducibility
 N_SAMPLE = 50

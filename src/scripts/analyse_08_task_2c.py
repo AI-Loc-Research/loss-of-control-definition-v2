@@ -1,6 +1,6 @@
-"""Task C (§3.3): same-entity rate and per-model correctness from one coder's verification sheet.
+"""Stage 8 Task C (§3.3): same-entity rate and per-model correctness from one coder's verification sheet.
 
-    uv run python -m src.scripts.analyse_task_c
+    run: uv run python -m src.scripts.analyse_08_task_2c
 
 Set the paths below, then run from the repo root.
 
@@ -39,12 +39,12 @@ from openpyxl.utils import get_column_letter
 from src.scripts.tag_agreement import COMPONENTS, MODELS, agreement_table, check_tags
 
 # --- Set these (paths relative to the repo root) ---
-CODER = "adya"   # column prefix in the coder sheet
-CODER_PATH = "materials/50_random_scenarios_proportionally_adya.xlsx"
+CODER = "rujuta"   # column prefix in the coder sheet
+CODER_PATH = "materials/08_task_2c_50_random_scenarios_rujuta.xlsx"
 CODER_SHEET = "sample"
 TAGS_PATH = "output/07_task_2c_llm_judgements_merged.xlsx"
 TAGS_SHEET = "judgements"
-OUTPUT_PATH = f"output/08_task_2c_human_verification_{CODER}.xlsx"
+OUTPUT_PATH = f"output/08_task_2c_human_judgement_result_{CODER}.xlsx"
 
 PRESENT = {"Clear", "Ambiguous"}
 NOT_SPECIFIED = "Not specified"
